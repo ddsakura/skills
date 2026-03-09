@@ -1,0 +1,8 @@
+{
+  "name": "Native to Figma Runner",
+  "id": "ntf-runner-2025",
+  "api": "1.0.0",
+  "main": "code.js",
+  "ui": "ui.html",
+  "editorType": ["figma"]
+}
